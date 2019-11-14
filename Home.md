@@ -17,4 +17,4 @@ The consulting company is aiming to further grow and to support its customers wi
 ### Current Process
 The current process as shown in the picture below (insert picture), shows the current process of the RedroWal company.
 ### Future Process
-![Future Onboarding Process] (C:\Users\acras\Desktop\FHNW\03_DBP\Assessment)
+![Future Onboarding Process](C:\Users\acras\Desktop\FHNW\03_DBP\Assessment)
