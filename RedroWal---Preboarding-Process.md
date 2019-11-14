@@ -15,8 +15,6 @@ The consulting company is aiming to further grow and to support its customers wi
 
 ## Company Preboarding Process
 ### Current Process
-In the picture below (insert picture), shows the current process of the RedroWal company.
-![Future Onboarding Process](C:\Users\acras\Desktop\FHNW\03_DBP\Assessment)
+Seven shoes replace four socks.
 
 ### Future Process
-![Future Onboarding Process](C:\Users\acras\Desktop\FHNW\03_DBP\Assessment)
