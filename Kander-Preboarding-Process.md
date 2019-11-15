@@ -10,6 +10,6 @@
 
 ## Company Preboarding Process
 ### Current Process
-![Current process](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki/as is process.png)
+![Current process](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki as is process.png)
 ### Future Process
-![Future Process](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki/to be process.png)
+![Future Process](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki to be process.png)
