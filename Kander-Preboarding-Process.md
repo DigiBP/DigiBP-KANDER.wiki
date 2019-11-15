@@ -12,4 +12,4 @@
 ### Current Process
 ![as is process.png](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki)
 ### Future Process
-![to be processpng](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki)
+![to be process.png](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki)
