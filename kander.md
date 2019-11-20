@@ -5,5 +5,12 @@ Please find further information on the next page.
 ----
 
 Interested in working with us? 
-We gladly receive your application (motivation letter, resume and certificates & diplomas) via: <br>
+We gladly receive your application via: <br>
 hrmkander@gmail.com
+
+Please send us the following documents:
+* Motivation letter
+* Resume
+* Diploma
+* Certificates
+
