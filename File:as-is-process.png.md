@@ -1,1 +1,0 @@
-![as is process](https://github.com/DigiBP/DigiBP-KANDER/tree/master/src/wiki)
