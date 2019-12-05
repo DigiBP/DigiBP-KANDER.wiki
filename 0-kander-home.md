@@ -2,7 +2,7 @@
 
 Welcome to kander! 
 
-You can find more information on the next pages:
+You can find more information on the next pages: <br/>
 0 kander home <br/>
 1 kander company <br/>
 2 kander as is process <br/>
