@@ -8,6 +8,6 @@
 
 ## Authors
 
-Angelina Markl angelina.markl@students.fhnw.ch
-Anna Raselli anna.raselli@students.fhnw.ch
-Eliane Rickert eliane.rickert@students.fhnw.ch
+Angelina Markl angelina.markl@students.fhnw.ch <br/>
+Anna Raselli anna.raselli@students.fhnw.ch <br/>
+Eliane Rickert eliane.rickert@students.fhnw.ch <br/>
