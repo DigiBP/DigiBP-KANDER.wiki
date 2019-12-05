@@ -2,9 +2,10 @@
 
 **Welcome to kander!**
 
+***
+
 You can find further information on the pages below: <br/>
 
-***
 [0 kander home](https://github.com/DigiBP/DigiBP-KANDER/wiki/0-kander-home) <br/>
 [1 kander introduction](https://github.com/DigiBP/DigiBP-KANDER/wiki/1-kander-introduction) <br/>
 [2 kander as is process](https://github.com/DigiBP/DigiBP-KANDER/wiki/2-kander-as-is-process) <br/>
