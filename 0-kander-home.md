@@ -2,7 +2,7 @@
 
 **Welcome to kander!**
 
-You can find more information on the next pages: <br/>
+You can find further information on the pages below: <br/>
 
 ***
 [0 kander home](https://github.com/DigiBP/DigiBP-KANDER/wiki/0-kander-home) <br/>
@@ -12,5 +12,5 @@ You can find more information on the next pages: <br/>
 [4 kander conclusion](https://github.com/DigiBP/DigiBP-KANDER/wiki/4-kander-conclusion) <br/>
 ***
 
-Feel free to ask us if you have any more questions:
+Contact:
 hrmkander@gmail.com
