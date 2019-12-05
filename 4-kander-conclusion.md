@@ -1,12 +1,8 @@
-# Conclusion 
+**Improved Process**
 
-## Improved Process
+**Future Ideas**
 
-## Future Ideas
-
-
-
-## Authors
+**Authors**
 
 Angelina Markl angelina.markl@students.fhnw.ch <br/>
 Anna Raselli anna.raselli@students.fhnw.ch <br/>
