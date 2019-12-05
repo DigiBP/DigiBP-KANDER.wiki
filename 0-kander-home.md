@@ -5,7 +5,7 @@
 You can find more information on the next pages: <br/>
 
 ***
-0 kander home <br/>
+[0 kander home](https://github.com/DigiBP/DigiBP-KANDER/wiki/1-kander-introduction) <br/>
 1 kander company <br/>
 2 kander as is process <br/>
 3 kander to be process <br/>
