@@ -5,11 +5,11 @@
 You can find more information on the next pages: <br/>
 
 ***
-[0 kander home](https://github.com/DigiBP/DigiBP-KANDER/wiki/1-kander-introduction) <br/>
-1 kander company <br/>
-2 kander as is process <br/>
-3 kander to be process <br/>
-4 kander conclusion <br/>
+[0 kander home] <br/>
+[1 kander introduction](https://github.com/DigiBP/DigiBP-KANDER/wiki/1-kander-introduction) <br/>
+[2 kander as is process](https://github.com/DigiBP/DigiBP-KANDER/wiki/2-kander-as-is-process) <br/>
+[3 kander to be process](https://github.com/DigiBP/DigiBP-KANDER/wiki/3-kander-to-be-process) <br/>
+[4 kander conclusion](https://github.com/DigiBP/DigiBP-KANDER/wiki/4-kander-conclusion) <br/>
 ***
 
 Feel free to ask us if you have any more questions:
