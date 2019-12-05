@@ -18,11 +18,3 @@ In 2018, kander is a company with approx. 237 employees and over 37 sales partne
 In 2019, the executive management of kander set the goal to start improving its internal processes in order to being able to offer the most excellent service and technologies to its customers and citizens. The company and its valuable employees are now starting with the change within the company. 
 
 As we want to become a leader within our field, we must optimize kander to make our products accessible to our valuable customers. Therefore, kander will focus on the most valuable technologies to improve its organization, products, and relations in the long-run. 
-
-----
-## Company Preboarding Process
-The improvement process starts with the preboarding process of kander. With digitalizing the shorter but nevertheless important processes, we want to create the change we need at kander. Following the digitalization of the preboarding process at kander explained in detail:
-
-### Current Process
-
-### Future Process
