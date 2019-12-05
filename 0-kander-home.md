@@ -11,5 +11,5 @@ You can find further information on the pages below: <br/>
 [4 kander conclusion](https://github.com/DigiBP/DigiBP-KANDER/wiki/4-kander-conclusion) <br/>
 ***
 
-Contact:
+### Contact 
 hrmkander@gmail.com
