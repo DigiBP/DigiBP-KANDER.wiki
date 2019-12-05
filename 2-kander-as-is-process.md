@@ -1,9 +1,11 @@
 ![1](https://user-images.githubusercontent.com/55824459/69340700-5925c100-0c68-11ea-8d8f-6624baf15645.PNG)
 ***
-**Preboarding Process**
+## Current Process
 
-**Process Problems**
+### Preboarding Process
 
-**Focus**
+### Process Problems
 
-**Employees Support**
+### Focus
+
+### Employees Support
