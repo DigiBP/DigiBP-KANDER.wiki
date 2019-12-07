@@ -20,6 +20,7 @@
 ![Bild22](https://user-images.githubusercontent.com/55824459/70378977-7b396780-1927-11ea-90fc-ac647c6598a7.png)
 
 ## Decision Tables
+![1_1](https://user-images.githubusercontent.com/55824459/70379108-efc0d600-1928-11ea-9e35-fc31b7fb6486.png)
 ![1_2](https://user-images.githubusercontent.com/55824459/70379110-f0596c80-1928-11ea-8b28-659ca01fba56.png)
 ![Bild10](https://user-images.githubusercontent.com/55824459/70379111-f0596c80-1928-11ea-9a5a-b8e4617320f9.png)
 ![Bild17](https://user-images.githubusercontent.com/55824459/70379112-f0596c80-1928-11ea-8c19-6c15301eb9fd.png)
