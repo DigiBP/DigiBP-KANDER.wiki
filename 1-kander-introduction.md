@@ -28,4 +28,7 @@ As of now, we start step by step to implement these changes while keeping up our
 We want to start digitalising with processes and set our focus on processes of the Human Ressources Management (HRM) department. Firstly, kander wants to improve the hiring process, starting with the onboarding and preboarding process, while working our way back to the beginning of the process. 
 
 Following the project plan for the digitalisation of the preboarding process:
-<img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG">
+
+|--------------------------------|
+|![Project Plan](<img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG">)|
+
