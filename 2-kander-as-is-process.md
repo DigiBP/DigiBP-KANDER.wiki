@@ -9,7 +9,7 @@
 ### Focus Tasks
 
 ### Employees Support
-![1](https://user-images.githubusercontent.com/55824459/70378969-7aa0d100-1927-11ea-8e5c-8d0bca290005.png)
+![1](https://user-images.githubusercontent.com/55824459/70378969-7aa0d100-1927-11ea-8e5c-8d0bca290005.png | width=100)
 ![1_text](https://user-images.githubusercontent.com/55824459/70378970-7aa0d100-1927-11ea-9c5c-5113efc33c2b.png)
 ![2](https://user-images.githubusercontent.com/55824459/70378971-7aa0d100-1927-11ea-9ee7-79f24fb4673b.png)
 ![3](https://user-images.githubusercontent.com/55824459/70378972-7aa0d100-1927-11ea-8c88-ecdbe63c76aa.png)
