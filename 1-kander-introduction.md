@@ -19,11 +19,9 @@ In 2019, the executive management of kander set the goal to start improving its 
 
 As we want to become a leader within our field, we must optimize kander to make our products accessible to our valuable customers. Therefore, kander will focus on the most valuable technologies to improve its organization, products, and relations in the long-run. 
 <br/>
-Find further information in our general information brochure: <br/>
-
+Find further information in our general information brochure: 
 [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
 <br/>
-
 ## kander Digitalisation 
 From September 2019 to August 2021, kander wants to digitalise specific processes within the company. Important processes at kander which could be improved through exisiting technological tools, will now be digitalised. 
 
