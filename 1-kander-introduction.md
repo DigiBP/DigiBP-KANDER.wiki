@@ -29,6 +29,6 @@ We want to start digitalising with processes and set our focus on processes of t
 
 Following the project plan for the digitalisation of the preboarding process:
 
-<img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG" style="border: 1px solid black" />
-
-The focus group is excited to present the improved and digitalised preboarding process on kander's internal Christmas event on December 19, 2019. We are excited to see you there! 
+<img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG" style="border: 1px solid black" /> 
+<br/>
+The focus group is excited to present the improved and digitalised preboarding process on kander's internal Christmas event on December 19, 2019. We are looking forward to seeing you there! 
