@@ -18,6 +18,10 @@ The second part of the process shows...
 ![Bild15](https://user-images.githubusercontent.com/55824459/70394063-72ad6380-19f1-11ea-9604-8b2f2450c786.png)
 The third part of the process shows...
 
+Documents for the new employee:
+* [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
+* [kander NDA.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937128/kander.NDA.pdf)
+
 ### Part 4/4
 ![Bild22](https://user-images.githubusercontent.com/55824459/70394118-1434b500-19f2-11ea-938b-b8f23ad30a72.png)
 The last part of the process shows...
