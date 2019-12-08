@@ -20,14 +20,15 @@ In 2019, the executive management of kander set the goal to start improving its 
 As we want to become a leader within our field, we must optimize kander to make our products accessible to our valuable customers. Therefore, kander will focus on the most valuable technologies to improve its organization, products, and relations in the long-run. 
 
 ## kander Digitalisation 
-From September 2019 to August 2021, kander wants to digitalise specific processes. The processes which are important, however, could be improved through exisitng technological tools, will now be digitalised at kander. 
+From September 2019 to August 2021, kander wants to digitalise specific processes within the company. Important processes at kander which could be improved through exisiting technological tools, will now be digitalised. 
 
-As of now, we start step by step to implement these changes while keeping up our quality. 
+As of now, we start step by step to implement these changes while keeping our high-quality. 
 
 ### Start Digitalisation 
-We want to start digitalising with processes and set our focus on processes of the Human Ressources Management (HRM) department. Firstly, kander wants to improve the hiring process, starting with the onboarding and preboarding process, while working our way back to the beginning of the process. 
+We want to start digitalising with processes and set our focus on processes of the Human Ressources Management (HRM) department. Firstly, kander wants to improve the hiring process, starting with the onboarding and preboarding process, while working our way back to the beginning of the hiring process. 
 
 Following the project plan for the digitalisation of the preboarding process:
 
 <img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG" style="border: 1px solid black" />
 
+The focus group is excited to present the improved and digitalised preboarding process on kander's internal Christmas event on December 19, 2019. We are excited to see you there! 
