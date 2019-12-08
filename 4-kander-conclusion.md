@@ -4,6 +4,7 @@
 ### Improved Process
 At the first glance over the two wiki pages, there is a difference between the length of the two processes. Although the to be process seems longer, the tasks of the employees at kander are massively reduced. 
 
+MAY PUT OVERVIEW HERE! [ACR246]
 TO BE CONTINUED!! 
 
 ### Future Projects
