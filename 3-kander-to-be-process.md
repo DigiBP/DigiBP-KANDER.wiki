@@ -4,7 +4,7 @@
 The to be process is as follows: 
 ![2_2](https://user-images.githubusercontent.com/55824459/70394186-bb195100-19f2-11ea-8e66-b6f3b488f1de.png)
 
-**Part 1**
+### Part 1/4
 ![Bild2](https://user-images.githubusercontent.com/55824459/70394262-c456ed80-19f3-11ea-8c8e-89fabf4ff43a.png)
 
 ![Bild3](https://user-images.githubusercontent.com/55824459/70394269-d3d63680-19f3-11ea-902e-17a64b57a615.png)
@@ -51,7 +51,7 @@ Restart Process <br/>
 ![2-19](https://user-images.githubusercontent.com/55824459/70394384-ee5cdf80-19f4-11ea-9e32-087242e3d901.png) <br/>
 If completely wrong mail address: identity cannot be confirmed  process needs to be restarted (by confirming this task, the process will be discarded, and to collect new input data a new instance needs to be started). <br/>
 
-**Part 2**
+### Part 2/4
 ![Bild9](https://user-images.githubusercontent.com/55824459/70394421-4f84b300-19f5-11ea-80e6-f5c9aa4da237.png)
 
 Decision Table:
@@ -81,7 +81,7 @@ Set up Hardware and Software
 
 In the User Task ‘Set up Hardware and Software’ the user gets read-only information needed to know which software he needs to install on the new employee’s hardware.
 
-**Part 3/4**
+### Part 3/4
 ![Bild16](https://user-images.githubusercontent.com/55824459/70394513-27498400-19f6-11ea-9857-1d4bf56479cf.png)
 
 Decision Table
@@ -127,7 +127,7 @@ The Name and Surname of the New Employee are posted to the service. The service 
 Mail validation Documents to Head of the Department:
 ![2_17](https://user-images.githubusercontent.com/55824459/70394732-fff3b680-19f7-11ea-9491-03147ae35f2f.png)
 
-**Part 4/4**
+### Part 4/4
 ![Bild23](https://user-images.githubusercontent.com/55824459/70394746-1e59b200-19f8-11ea-813e-65a677694bb4.png)
 
 Set-up Workplace
