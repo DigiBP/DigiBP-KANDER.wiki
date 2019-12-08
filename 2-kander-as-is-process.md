@@ -13,12 +13,12 @@ The process itself is working, however, with the tools available on the market, 
 
 ![Bild8](https://user-images.githubusercontent.com/55824459/70393724-455eb680-19ed-11ea-88f4-5718262fde92.png)
 
-Decision Table 
-![Bild10](https://user-images.githubusercontent.com/55824459/70393738-88b92500-19ed-11ea-981e-ad35e25ddbdc.png)
+Software and tools
+![Bild 2-7](https://user-images.githubusercontent.com/55824459/70394058-5ad5df80-19f1-11ea-83a5-cf0e06277e53.png)
 
-The employee dossier entry looks as follows:
+![Bild15](https://user-images.githubusercontent.com/55824459/70394063-72ad6380-19f1-11ea-9604-8b2f2450c786.png)
 
-
+![Bild22](https://user-images.githubusercontent.com/55824459/70394118-1434b500-19f2-11ea-938b-b8f23ad30a72.png)
 ### Focus Tasks
 
 ### Employees Support
