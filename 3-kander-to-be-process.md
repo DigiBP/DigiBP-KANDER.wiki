@@ -103,8 +103,34 @@ Sheet: Events to set:
 
 Onboarding Schedule after:
 Sheet: Scheduled events:
+![2_13](https://user-images.githubusercontent.com/55824459/70394655-5dd3ce80-19f7-11ea-8240-ce1bf8129710.png)
+Sheet: Events to set:
+![2_14](https://user-images.githubusercontent.com/55824459/70394656-5f9d9200-19f7-11ea-805b-e5c4628d1dee.png)
+Sheet: Calendar:
+![2_15](https://user-images.githubusercontent.com/55824459/70394657-61675580-19f7-11ea-82a0-1b002ee119b1.png)
 
+6. Get Onboarding Schedule 
+![Bild19](https://user-images.githubusercontent.com/55824459/70394688-9ecbe300-19f7-11ea-9414-fe3462bd96bc.png)
+This service outputs the dates and times of the scheduled onboarding modules from the excel file Onboarding Schedule (sheet = scheduled events).
 
+7. Send Onboarding Schedule
+![Bild20](https://user-images.githubusercontent.com/55824459/70394699-b3a87680-19f7-11ea-86ec-d5742c7ac409.png)
+The Name, Surname, Mail Address as well as the dates and times of the scheduled onboarding modules are posted to the service. The service then constructs a mail to send to the new employee containing the onboarding schedule. This is done by composing strings of the date, time of a module and additional information (who is responsible for the meeting) depending on if the module is happening or not. Finally, one single mail containing the dates of all modules will be sent to the candidate and copies will be sent to the responsible employees.
 
+Mail Onboarding Schedule to Candidate:
+![2_16](https://user-images.githubusercontent.com/55824459/70394709-d044ae80-19f7-11ea-96b5-c7934b7a4a5e.png)
 
+8. Send Validation Documents
+![Bild21](https://user-images.githubusercontent.com/55824459/70394718-e2bee800-19f7-11ea-8103-07fb58e14b15.png)
+The Name and Surname of the New Employee are posted to the service. The service then sends a mail to the department head (kander.HeadDep@gmail.com) containing the name of the new employee and all needed files for the candidate to get started (Kander General Information, Kander NDA, Software and Tools=all logins for the employee to get started, New Employee Dossier=Info for department head)
+
+Mail validation Documents to Head of the Department:
+![2_17](https://user-images.githubusercontent.com/55824459/70394732-fff3b680-19f7-11ea-9491-03147ae35f2f.png)
+
+**Part 4/4**
+![Bild23](https://user-images.githubusercontent.com/55824459/70394746-1e59b200-19f8-11ea-813e-65a677694bb4.png)
+
+Set-up Workplace
+![Bild24](https://user-images.githubusercontent.com/55824459/70394751-2e719180-19f8-11ea-961b-4e88971af458.png)
+In the User Task ‘Set up Workplace’ the user gets read-only instructions needed to set up the workplace correctly (what to do with the equipment and validation documents).
 
