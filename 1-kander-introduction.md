@@ -32,6 +32,6 @@ Following the project plan for the digitalisation of the preboarding process:
 <img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG" style="border: 1px solid black" /> 
 <br/>
 The focus group is excited to present the improved and digitalised preboarding process on kander's internal Christmas event on December 19, 2019. We are looking forward to seeing you there! 
-
+<br/>
 Find further information in our general information brochure: <br/>
 [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
