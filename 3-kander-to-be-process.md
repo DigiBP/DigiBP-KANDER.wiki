@@ -3,7 +3,7 @@
 ## Digitalised Process 
 The to be process is as follows: 
 ![to be process](https://user-images.githubusercontent.com/55824459/70393616-0a0fb800-19ec-11ea-8f75-f7e27e27a5e0.png)
-
+(Describe whole process)
 ### Overview Changes
 
 ### Task Group Explanation
