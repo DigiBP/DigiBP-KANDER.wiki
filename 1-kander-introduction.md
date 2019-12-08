@@ -17,7 +17,7 @@ In 2018, kander is a company with approx. 237 employees and over 37 sales partne
 ### Kander Future 
 In 2019, the executive management of kander set the goal to start improving its internal processes in order to being able to offer the most excellent service and technologies to its customers and citizens. The company and its valuable employees are now starting with the change within the company. 
 
-As we want to become a leader within our field, we must optimize kander to make our products accessible to our valuable customers. Therefore, kander will focus on the most valuable technologies to improve its organization, products, and relations in the long-run. 
+As we want to become a leader within our field, we must optimize kander to make our products accessible to our valuable customers. Therefore, kander will focus on the most valuable technologies to improve its organization, products, and relations in the long-run. <br/>
 <br/>
 Find further information in our general information brochure: 
 [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
