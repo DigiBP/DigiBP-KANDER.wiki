@@ -18,6 +18,11 @@ In 2018, kander is a company with approx. 237 employees and over 37 sales partne
 In 2019, the executive management of kander set the goal to start improving its internal processes in order to being able to offer the most excellent service and technologies to its customers and citizens. The company and its valuable employees are now starting with the change within the company. 
 
 As we want to become a leader within our field, we must optimize kander to make our products accessible to our valuable customers. Therefore, kander will focus on the most valuable technologies to improve its organization, products, and relations in the long-run. 
+<br/>
+Find further information in our general information brochure: <br/>
+
+[kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
+<br/>
 
 ## kander Digitalisation 
 From September 2019 to August 2021, kander wants to digitalise specific processes within the company. Important processes at kander which could be improved through exisiting technological tools, will now be digitalised. 
@@ -32,8 +37,3 @@ Following the project plan for the digitalisation of the preboarding process:
 <img width="587" alt="Project Plan" src="https://user-images.githubusercontent.com/55824459/70379872-ec324c80-1932-11ea-89b2-e41f40d0c436.PNG" style="border: 1px solid black" /> 
 <br/>
 The focus group is excited to present the improved and digitalised preboarding process on kander's internal Christmas event on December 19, 2019. We are looking forward to seeing you there! 
-<br/>
-<br/>
-Find further information in our general information brochure: <br/>
-
-[kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
