@@ -14,9 +14,6 @@ The first part of the process shows...
 ![Bild8](https://user-images.githubusercontent.com/55824459/70393724-455eb680-19ed-11ea-88f4-5718262fde92.png)
 The second part of the process shows...
 
-Software and tools
-![Bild 2-7](https://user-images.githubusercontent.com/55824459/70394058-5ad5df80-19f1-11ea-83a5-cf0e06277e53.png)
-
 ### Part 3/4
 ![Bild15](https://user-images.githubusercontent.com/55824459/70394063-72ad6380-19f1-11ea-9604-8b2f2450c786.png)
 The third part of the process shows...
