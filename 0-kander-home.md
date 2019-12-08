@@ -11,5 +11,5 @@ You can find further information on the pages below: <br/>
 ***
 
 ### Contact 
-kander
+kander <br/>
 hrmkander@gmail.com
