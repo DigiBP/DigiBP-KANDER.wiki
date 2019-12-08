@@ -2,10 +2,4 @@
 ***
 ## Digitalised Process 
 The to be process is as follows: 
-![to be process](https://user-images.githubusercontent.com/55824459/70393616-0a0fb800-19ec-11ea-8f75-f7e27e27a5e0.png)
-(Describe whole process)
-### Overview Changes
-
-### Task Group Explanation
-
-### Employees Interaction
+![Bild 2-2](https://user-images.githubusercontent.com/55824459/70394141-53630600-19f2-11ea-80eb-9f18e867b2a5.png)
