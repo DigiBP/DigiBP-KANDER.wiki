@@ -42,4 +42,4 @@ This includes the receiving of the equipment and documents as well as the set up
 ### Challenges
 The process itself is working, however, with the tools available on the market, there are many improvements which can be made. A challenge that this process is facing is, that it is rather time consuming and involves many little tasks of other departments. Therefore, there is a high waste of time. Furthermore, many processes require an employee of kander to collect and send information, which could be done with the implementation of chatbots and so on.
 
-Overall, the preboarding process at kander is rather time consuming and this needs to be improved / changed. 
+Overall, the preboarding process at kander is rather time consuming and this needs to be improved and digitalised. 
