@@ -17,11 +17,16 @@ The first part of the process shows the start of the process, which begins when 
 
 ### Part 2/4
 ![Bild8](https://user-images.githubusercontent.com/55824459/70393724-455eb680-19ed-11ea-88f4-5718262fde92.png)
-The second part of the process shows...
+The second part of the process shows the tasks from IT and the hiring department. The next task is to determine which software, access rights and equipment the new employee needs, which is done by a decision table (shown below) of the hiring department. 
+
+Decision Table
+![Bild10](https://user-images.githubusercontent.com/55824459/70467454-875b2b80-1ac5-11ea-8fb5-88d03bcbd8e0.png)
+
+After that, the IT-department creates with the support of the employee dossiers the logins and key cards. Furthermore, a sofrware and tools info is created. FOllowing the equipment such as a computer, loudspeaker for conference calls, other machines, etc. are allocated. When everything is collected, then the set up of the hardware and software takes place. After that, an IT employee then delivers the documents, equipment, access cards and so on to the hiring department. 
 
 ### Part 3/4
 ![Bild15](https://user-images.githubusercontent.com/55824459/70394063-72ad6380-19f1-11ea-9604-8b2f2450c786.png)
-The third part of the process shows...
+The third part of the process shows further tasks from the HRM. A human resources managers then determines the onboarding schedule for the new employee.
 
 Documents for the new employee:
 * [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
