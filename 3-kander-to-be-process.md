@@ -84,6 +84,10 @@ In the User Task ‘Set up Hardware and Software’ the user gets read-only info
 ### Part 3/4
 ![Bild16](https://user-images.githubusercontent.com/55824459/70394513-27498400-19f6-11ea-9857-1d4bf56479cf.png)
 
+**Validation Documents**
+* [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
+* [kander NDA.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937128/kander.NDA.pdf)
+
 Decision Table <br/>
 ![Bild17](https://user-images.githubusercontent.com/55824459/70394518-3af4ea80-19f6-11ea-9985-f020902baa03.png) <br/>
 
