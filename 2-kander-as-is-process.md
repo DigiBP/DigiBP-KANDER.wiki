@@ -13,7 +13,7 @@ The process requires different tasks from four different departments / roles:
 The process is divided into four different parts and explained in further detail below. 
 ### Part 1/4
 ![Bild1](https://user-images.githubusercontent.com/55824459/70393680-c8cbd800-19ec-11ea-81f0-f826d21a77e3.png)
-The first part of the process shows...
+The first part of the process shows the start of the process, which begins when the candidate accepts the offer and signed the contract at kander. The first task is then to store the basic candidate information and to open up a new employees dossier. Then, a message is send out to the candidate to request the personal information required. After the HRM receives the information from the new employee, a human resources manager saves it in the employee's dossier.  
 
 ### Part 2/4
 ![Bild8](https://user-images.githubusercontent.com/55824459/70393724-455eb680-19ed-11ea-88f4-5718262fde92.png)
