@@ -84,10 +84,6 @@ In the User Task ‘Set up Hardware and Software’ the user gets read-only info
 ### Part 3/4
 ![Bild16](https://user-images.githubusercontent.com/55824459/70394513-27498400-19f6-11ea-9857-1d4bf56479cf.png)
 
-**Validation Documents**
-* [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
-* [kander NDA.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937128/kander.NDA.pdf)
-
 Decision Table <br/>
 ![Bild17](https://user-images.githubusercontent.com/55824459/70394518-3af4ea80-19f6-11ea-9985-f020902baa03.png) <br/>
 
@@ -130,6 +126,10 @@ The Name and Surname of the New Employee are posted to the service. The service 
 
 Mail validation Documents to Head of the Department: <br/>
 ![2_17](https://user-images.githubusercontent.com/55824459/70394732-fff3b680-19f7-11ea-9491-03147ae35f2f.png) <br/>
+
+**Validation Documents**
+* [kander general information.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937120/kander.general.information.pdf)
+* [kander NDA.pdf](https://github.com/DigiBP/DigiBP-KANDER/files/3937128/kander.NDA.pdf)
 
 ### Part 4/4
 ![Bild23](https://user-images.githubusercontent.com/55824459/70394746-1e59b200-19f8-11ea-813e-65a677694bb4.png) <br/>
