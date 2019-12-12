@@ -7,9 +7,12 @@ The future preboarding process is as follows:
 As well as in the as is process the different tasks are allocated to different departments/roles. 
 The department/roles defined in the as is process stay the same in the to be process, namely Candidate/New Employee, HRM, IT and Department.
 
-The process is divided into four different parts and explained in further detail below.
+The process is divided into four different parts.
+In each of these parts there is a short overview of the digital optimizations described in the beginning. After the overview a further detailed explanation of each task is following.  
 
 ### Part 1/4
+EXPLAIN DIGITAL CHANGES BEFOREHAND!
+At the beginning of the process the HRM gets an overview with the data already collected. 
 ![Bild2](https://user-images.githubusercontent.com/55824459/70394262-c456ed80-19f3-11ea-8c8e-89fabf4ff43a.png)<br/>
 
 ![Bild3](https://user-images.githubusercontent.com/55824459/70394269-d3d63680-19f3-11ea-902e-17a64b57a615.png)<br/>
