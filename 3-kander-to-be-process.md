@@ -39,7 +39,7 @@ Mail to candidate:<br/>
 
 Chatbot<br/>
 INSERT CHATBOT MOVIE - FILM AB <<<<br/>
-![](src/wiki/chatbot_conversation.gif)
+![Chatbot Conversation](src/wiki/chatbot_conversation.gif) <br/>
 The chatbot first asks for the Name and Mail Address of the candidate to confirm the identity.
 It also asks for date of birth, nationality, gender, marital status, number of kids, social security number (AHV), bank, IBAN.<br/>
 
