@@ -1,8 +1,13 @@
 ![1](https://user-images.githubusercontent.com/55824459/69340700-5925c100-0c68-11ea-8d8f-6624baf15645.PNG)
 ***
 ## To Be Process
-The to be process is as follows: 
+The future preboarding process is as follows: 
 ![2_2](https://user-images.githubusercontent.com/55824459/70394186-bb195100-19f2-11ea-8e66-b6f3b488f1de.png) <br/>
+
+As well as in the as is process the different tasks are allocated to different departments/roles. 
+The department/roles defined in the as is process stay the same in the to be process, namely Candidate/New Employee, HRM, IT and Department.
+
+The process is divided into four different parts and explained in further detail below.
 
 ### Part 1/4
 ![Bild2](https://user-images.githubusercontent.com/55824459/70394262-c456ed80-19f3-11ea-8c8e-89fabf4ff43a.png)<br/>
