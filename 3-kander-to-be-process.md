@@ -126,7 +126,7 @@ This service outputs the dates and times of the scheduled onboarding modules fro
 The Name, Surname, Mail Address as well as the dates and times of the scheduled onboarding modules are posted to the service. The service then constructs a mail to send to the new employee containing the onboarding schedule. This is done by composing strings of the date, time of a module and additional information (who is responsible for the meeting) depending on if the module is happening or not. Finally, one single mail containing the dates of all modules will be sent to the candidate and copies will be sent to the responsible employees.<br/>
 
 Mail Onboarding Schedule to Candidate: <br/>
-![2_16](https://user-images.githubusercontent.com/55528987/70710011-88b37080-1cde-11ea-8920-421c9e7658a8.png) <br/>
+![2_16](https://user-images.githubusercontent.com/55528987/70710447-80a80080-1cdf-11ea-8f91-1bcf56ad02a0.png) <br/>
 
 8. Send Validation Documents <br/>
 ![Bild21](https://user-images.githubusercontent.com/55824459/70394718-e2bee800-19f7-11ea-8103-07fb58e14b15.png) <br/>
