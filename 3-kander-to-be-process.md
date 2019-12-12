@@ -118,8 +118,8 @@ Sheet: Calendar: <br/>
 ![2_15](https://user-images.githubusercontent.com/55824459/70394657-61675580-19f7-11ea-82a0-1b002ee119b1.png) <br/>
 
 6. Get Onboarding Schedule <br/>
-![Bild19](https://user-images.githubusercontent.com/55824459/70394688-9ecbe300-19f7-11ea-9414-fe3462bd96bc.png) <br/>
-This service outputs the dates and times of the scheduled onboarding modules from the excel file Onboarding Schedule (sheet = scheduled events). <br/>
+![Bild19](https://user-images.githubusercontent.com/55528987/70710156-e21b9f80-1cde-11ea-97cd-029b4baf9974.png) <br/>
+This service outputs the dates and times of the scheduled onboarding modules from the excel file Onboarding Schedule (sheet = scheduled events). In the beginning it waits a few seconds to make sure that the excel file is already updated. <br/>
 
 7. Send Onboarding Schedule <br/>
 ![Bild20](https://user-images.githubusercontent.com/55824459/70394699-b3a87680-19f7-11ea-86ec-d5742c7ac409.png) <br/>
