@@ -1,11 +1,16 @@
 ![1](https://user-images.githubusercontent.com/55824459/69340700-5925c100-0c68-11ea-8d8f-6624baf15645.PNG)
 ***
 ## To Be Process
-The future preboarding process is as follows: 
+The HRM will execute the future preboarding process as follows: 
 ![2_2](https://user-images.githubusercontent.com/55824459/70394186-bb195100-19f2-11ea-8e66-b6f3b488f1de.png) <br/>
 
 As well as in the as is process the different tasks are allocated to different departments/roles. 
-The department/roles defined in the as is process stay the same in the to be process, namely Candidate/New Employee, HRM, IT and Department.
+The department/roles defined in the as is process stay the same in the to be process, namely:
+
+* Candidate/New Employee 
+* HRM
+* IT
+* Department hiring new employee
 
 The process is divided into four different parts.
 In each of these parts there is a short overview of the digital optimizations described in the beginning. After the overview a further detailed explanation of each task is following.  
