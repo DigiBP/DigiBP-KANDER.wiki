@@ -22,3 +22,9 @@ Overall, the preboarding process at kander is rather time consuming and this nee
 ## To Be Process
 The future preboarding process at kander will be as follows:
 ![2_2](https://user-images.githubusercontent.com/55824459/70394186-bb195100-19f2-11ea-8e66-b6f3b488f1de.png) <br/>
+
+To get to the further detailed descriptions of the implementation please visit the designated page for this.
+[1. Part out of 4](https://github.com/DigiBP/DigiBP-KANDER/wiki/2.1-Part-1)
+[2. Part out of 4](https://github.com/DigiBP/DigiBP-KANDER/wiki/2.2-Part-2)
+[3. Part out of 4](https://github.com/DigiBP/DigiBP-KANDER/wiki/2.3-Part-3)
+[4. Part out of 4](https://github.com/DigiBP/DigiBP-KANDER/wiki/2.4-Part-4)
