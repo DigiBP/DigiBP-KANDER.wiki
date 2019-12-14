@@ -8,7 +8,7 @@ During a preboarding process a sequence of different tasks need to be carried ou
 * Department hiring new employee (Department)
 
 On this page the current as is process and the future to be process are displayed. 
-To gain a better overview of the digital optimization and the implementations the process is divided into four different parts. Each of these parts have their own pages which contain detailed information about each digitized task.
+To gain a better overview of the digital optimization and its implementations the process is divided into four parts. For each of the parts there is a separate page which contain detailed information about each digitized task.
 
 ## As Is Process
 The current preboarding process executed by the HRM is as follows: 
