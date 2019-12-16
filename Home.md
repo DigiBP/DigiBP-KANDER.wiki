@@ -39,4 +39,4 @@ The focus group is excited to present the improved and digitalised preboarding p
 ***
 
 Head to the following link to receive a process overview:<br/>
-[2. Process Overviews](https://github.com/DigiBP/DigiBP-KANDER/wiki/2.-Process-Overviews)
+[1. Process Overviews](https://github.com/DigiBP/DigiBP-KANDER/wiki/1.-Process-Overviews)
